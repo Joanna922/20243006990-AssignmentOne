@@ -10,6 +10,7 @@ import androidx.core.view.WindowInsetsCompat;
 import android.widget.ImageButton;
 import android.widget.Toast;
 import android.view.View;
+import android.content.Intent;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -27,43 +28,55 @@ public class MainActivity extends AppCompatActivity {
         ImageButton eventsButton = findViewById(R.id.eventsButton);
         ImageButton clubsButton = findViewById(R.id.clubsButton);
         ImageButton supportButton = findViewById(R.id.supportButton);
-// Facilities click event
+// Facilities
         facilitiesButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Toast.makeText(MainActivity.this,
-                        "Facilities clicked",
-                        Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(MainActivity.this,
+                        DetailActivity.class);
+
+                intent.putExtra("topic_index", 0);
+
+                startActivity(intent);
             }
         });
 
-// Events click event
+// Events
         eventsButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Toast.makeText(MainActivity.this,
-                        "Events clicked",
-                        Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(MainActivity.this,
+                        DetailActivity.class);
+
+                intent.putExtra("topic_index", 1);
+
+                startActivity(intent);
             }
         });
 
-// Clubs click event
+// Clubs
         clubsButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Toast.makeText(MainActivity.this,
-                        "Clubs clicked",
-                        Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(MainActivity.this,
+                        DetailActivity.class);
+
+                intent.putExtra("topic_index", 2);
+
+                startActivity(intent);
             }
         });
 
-// Support click event
+// Support
         supportButton.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                Toast.makeText(MainActivity.this,
-                        "Support clicked",
-                        Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(MainActivity.this,
+                        DetailActivity.class);
+
+                intent.putExtra("topic_index", 3);
+
+                startActivity(intent);
             }
         });
     }
