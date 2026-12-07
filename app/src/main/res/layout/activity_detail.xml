@@ -78,15 +78,23 @@
             android:textSize="14sp" />
 
         <!-- Content description -->
-        <TextView
-            android:id="@+id/detailContent"
+        <ScrollView
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
-            android:text="This is content"
-            android:textColor="#555555"
-            android:textSize="12sp"
-            android:gravity="top" />
+            android:fillViewport="true"
+            android:scrollbars="vertical">
+
+            <TextView
+                android:id="@+id/detailContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="This is content"
+                android:textColor="#000000"
+                android:textSize="16sp" />
+
+        </ScrollView>
 
     </LinearLayout>
 
